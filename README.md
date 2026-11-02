@@ -65,30 +65,6 @@ Development
 Integration Testing
         ↓
 UAT & Delivery
-```
-
----
-
-## 🚀 Selected Projects
-
-### Keshio
-
-Fintech platform designed around API-first architecture, security, device trust, authentication and scalable financial services.
-
-**Focus:** System Architecture · REST APIs · Security · Integration Design · Event-Driven Architecture
-
-### ID Wallet
-
-Digital identity wallet concept for secure management of identity documents, digital signatures and identity verification.
-
-**Focus:** Identity · Security · API Design · System Analysis · Digital Signatures
-
-### CityMind
-
-Smart-city platform concept connecting digital services through a unified integration architecture.
-
-**Focus:** APIs · Integrations · Data Flows · Platform Architecture
-
 ---
 
 ## 🛠 Tools & Technologies
